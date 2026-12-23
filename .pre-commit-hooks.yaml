@@ -1,0 +1,7 @@
+- id: mlpreflight
+  name: mlpreflight
+  description: Scan ML models, notebooks and code before committing
+  entry: mlpreflight scan
+  language: python
+  types: [file]
+  pass_filenames: true

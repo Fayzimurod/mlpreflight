@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mlpreflight"
+version = "1.0.0"
+description = "Scan ML models for malicious pickle, notebooks for secrets, CSVs for train/test leakage"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+keywords = ["machine-learning", "security", "pickle", "pytorch", "jupyter", "data-leakage", "mlops"]
+
+[project.urls]
+Homepage = "https://github.com/Fayzimurod/mlpreflight"
+Issues = "https://github.com/Fayzimurod/mlpreflight/issues"
+Changelog = "https://github.com/Fayzimurod/mlpreflight/blob/main/CHANGELOG.md"
+
+[project.scripts]
+mlpreflight = "mlpreflight.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
